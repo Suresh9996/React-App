@@ -1,0 +1,19 @@
+
+.card{
+    max-width: 300px;
+    display:block;
+    background-color: palevioletred;
+    padding:10px;
+    font-family: sans-serif;
+    border: 2px solid black;
+    border-radius:5px;
+    display: inline-block;
+    margin-left: 10px;
+    text-align:center;
+    
+   
+}
+.card img{
+    width: 200px;
+
+}
